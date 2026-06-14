@@ -1,0 +1,67 @@
+# ======================
+# Virtual Environment
+# ======================
+venv/
+env/
+ENV/
+.venv/
+
+# ======================
+# Python Cache
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# ======================
+# Jupyter Notebook
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Data Files (IMPORTANT)
+# ======================
+data/
+datasets/
+*.csv
+*.parquet
+*.json
+*.xlsx
+*.h5
+
+# Keep structure but ignore content (optional)
+!data/.gitkeep
+
+# ======================
+# Logs
+# ======================
+logs/
+*.log
+
+# ======================
+# Model / Output Files
+# ======================
+models/
+output/
+results/
+*.pkl
+*.joblib
+
+# ======================
+# OS Files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# IDEs
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# Environment Variables
+# ======================
+.env
